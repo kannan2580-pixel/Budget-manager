@@ -11,7 +11,7 @@ A sleek, responsive personal finance and budget manager built with **Vanilla HTM
 - 💵 **Multi-Currency Support**: Defaults to Indian Rupee (**INR ₹**), with instant conversion to USD ($), EUR (€), GBP (£), JPY (¥), CAD (CA$), and AUD (AU$).
 - 📊 **Interactive SVG Visualizations**:
   - **Category Donut Chart**: Hover highlights, percentages, and center totals.
-  - **6-Month Cash Flow Trend**: Side-by-side comparison of income and expenses.
+  - **6-Month Cash Flow Trend**: Side-by-side comparison of income and expense.
 - 🎯 **Category Budget Ceilings**: Set monthly targets per category with real-time visual progress bars (Safe <75%, Warning 75-99%, Exceeded ≥100%).
 - ⚡ **Quick-Add Presets**: 1-click presets for common Indian daily expenses (Chai & Snacks ₹40, Lunch Thali ₹160, DMart Groceries ₹750, Petrol ₹500, Salary ₹72,000).
 - 📱 **Mobile & Android PWA**:
